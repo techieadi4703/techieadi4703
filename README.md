@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Aditya Srivastava</h1>
 
 <h3 align="center">
-Full Stack Software Engineer • AI Engineer • Backend Developer • Open Source Contributor
+AI Resident - Engineering @ Curiflow • Backend & AI Engineer • Founding Eng @ BuildBazaarX, ex-OptionX • LeetCode Knight (1958)
 </h3>
 
 <p align="center">
-Building scalable products, AI powered applications, and production ready backend systems.
+Building scalable backend systems, distributed caching, and production LLM workflows. Open to Remote SDE, Backend & AI Engineer roles.
 </p>
 
 <p align="center">
@@ -19,9 +19,9 @@ Building scalable products, AI powered applications, and production ready backen
 
 <img src="https://img.shields.io/badge/Open%20Source-Love-red" />
 
-<img src="https://img.shields.io/badge/AI-Enthusiast-blue" />
+<img src="https://img.shields.io/badge/AI-Engineer-blue" />
 
-<img src="https://img.shields.io/badge/Backend-Engineer-success" />
+<img src="https://img.shields.io/badge/Backend-Systems-success" />
 
 </p>
 
@@ -29,29 +29,20 @@ Building scalable products, AI powered applications, and production ready backen
 
 # 🚀 About Me
 
-I'm a Full Stack Software Engineer passionate about building scalable software, backend systems, AI powered products, and developer tools.
+I'm **Aditya Srivastava**, a **B.Tech CSE** undergrad at **The LNM Institute of Information Technology (LNMIIT), Jaipur** (2023–2027), currently an **AI Resident - Engineering at Curiflow**.
 
-Currently working on production grade applications while continuously exploring Generative AI, distributed systems, and modern backend architecture.
-
-I enjoy transforming ambitious ideas into real products that solve meaningful problems.
+I specialize in scalable backend architecture, real-time systems, distributed caching, and production LLM/RAG workflows.
 
 ### Currently
 
-🌱 Building scalable SaaS applications
-
-🤖 Learning AI Agents and Advanced LLM Systems
-
-⚡ Exploring Distributed Systems & Cloud
-
-💻 Solving DSA regularly
-
-🚀 Contributing to Open Source
+- 🤖 **AI Resident - Engineering @ Curiflow** — scalable backend systems & production AI workflows
+- 🎯 Open to **Remote SDE / Backend / AI Engineer** roles
+- 💻 **LeetCode Knight (1958 peak, Top 3% globally, 600+ solved)**
+- 🚀 **Hacktoberfest 2025 Super Contributor** (13+ merged PRs)
 
 ---
 
 # 🌍 Portfolio
-
-### Personal Website
 
 🌐 https://adityasrivastava-potfolio.vercel.app
 
@@ -59,45 +50,29 @@ I enjoy transforming ambitious ideas into real products that solve meaningful pr
 
 # 💼 Experience
 
+## 🤖 AI Resident - Engineering
+**Curiflow** *(Sep 2026 – Present)*
+
+- Building scalable backend systems, distributed caching, and production LLM workflows.
+
+---
+
 ## 🚀 Founding Software Engineer
+**BuildBazaarX** *(Apr 2026 – Present)*
 
-**BuildBazaarX**
-
-• Building a multi role construction marketplace
-
-• Leading complete product development
-
-• Backend Architecture
-
-• Payments
-
-• Authentication
-
-• Dashboards
-
-• Database Design
-
-• Deployment
+- Led end-to-end architecture across **10+ modules** for a multi-role construction marketplace
+- Managed a team of **3–5 junior developers** (code reviews, delivery timelines, task execution)
+- Cut redundant API operations by **40%+** through API, query, and state optimization
+- Shipped custom authentication and **Razorpay HMAC** webhook verification at **<300ms** latency
 
 ---
 
 ## 💹 Software Developer Intern
+**OptionX** *(May 2025 – Jul 2025)*
 
-**OptionX**
-
-Worked on
-
-✔ Trading Platform
-
-✔ High performance React interfaces
-
-✔ FastAPI services
-
-✔ n8n Automation
-
-✔ Real time monitoring
-
-✔ Production APIs
+- Cut instrument search-to-action latency by **40%** for **1K+ daily users**
+- Shipped a **FastAPI** encryption service and **n8n** workflow automations
+- Built real-time **Nifty50** stale-feed monitoring alerts and scalable **Go** broker API integrations
 
 ---
 
@@ -106,202 +81,62 @@ Worked on
 ## Languages
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-
+![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
+---
 
-![Python](https://img.shields.io/badge/Python-black?style=for-the-badge&logo=python)
+## Backend & Real-Time
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go)
+Node.js • Express • FastAPI • Socket.io • REST APIs • PostgreSQL • Redis • MongoDB
 
 ---
 
-## Frontend
+## AI & LLM Systems
 
-React
-
-Next.js
-
-Tailwind CSS
-
-TypeScript
-
-Redux
-
-Framer Motion
-
-Shadcn UI
+LangChain • RAG • FAISS • Pinecone • Gemini API • Groq
 
 ---
 
-## Backend
+## Frontend & DevOps
 
-Node.js
-
-Express.js
-
-FastAPI
-
-REST APIs
-
-Authentication
-
-Webhooks
-
-MongoDB
-
-PostgreSQL
-
-Supabase
-
-Edge Functions
-
----
-
-## AI & ML
-
-Python
-
-Deep Learning
-
-NLP
-
-LLMs
-
-LangChain
-
-RAG
-
-Vector Databases
-
-FAISS
-
-Pinecone
-
-Gemini API
-
-Groq
-
----
-
-## DevOps & Tools
-
-Git
-
-GitHub
-
-Linux
-
-Docker
-
-GitHub Actions
-
-AWS EC2
-
-AWS S3
-
-Firebase
-
-Postman
-
-n8n
+React • Next.js • Docker • GitHub Actions • AWS (EC2, S3) • Linux
 
 ---
 
 # 🚀 Featured Projects
 
-## 🏗 BuildBazaarX
+## 📈 Tikki Trades
+Real-time trading terminal & AI trade journal
 
-Production ready construction marketplace
-
-⭐ Multi Role Platform
-
-⭐ Authentication
-
-⭐ Razorpay Integration
-
-⭐ Cost Estimator
-
-⭐ Role Based Dashboards
-
-⭐ Supabase
-
-⭐ Real Time Backend
+- **Express + Socket.io + Redis** streaming **100+ live instruments** at **<200ms** latency across **5,000+ global stocks**
+- Cut redundant LLM API calls by **~50%** via Redis cache-aside with MD5 hashing
+- Dual-LLM routing (Groq/Llama 3.3 + Gemini), Docker Compose + GitHub Actions CI
 
 ---
 
-## 📈 Tikki Trades
+## 🏗 BuildBazaarX
+Production-ready multi-role construction marketplace
 
-AI Powered Trading Platform
-
-⭐ Portfolio Tracking
-
-⭐ Live Market Data
-
-⭐ AI Trade Journal
-
-⭐ Smart Alerts
-
-⭐ Gemini AI
-
-⭐ Inngest
-
-⭐ MongoDB
+- 10+ backend modules, custom auth, **Razorpay HMAC** (<300ms), cost estimator, role-based dashboards
 
 ---
 
 ## 🤖 AI Resume Analyzer
+Semantic job matching & ATS scoring engine
 
-Resume scoring
-
-ATS optimization
-
-Semantic Search
-
-Vector Database
-
-Job Matching
-
-LLM Integration
+- Vector database semantic search, ATS optimization, LLM-powered resume feedback
 
 ---
 
-# 📊 Coding Profiles
+# 📊 Coding Profiles & 🏆 Achievements
 
-### LeetCode
-
-https://leetcode.com/u/techieadi4703
-
-✔ 600+ Problems Solved
-
-✔ Knight Rating
-
-✔ Peak Rating 1860
-
----
-
-### Codeforces
-
-https://codeforces.com/profile/techieadi4703
-
-✔ Regular Contest Participant
-
-✔ Rating 1101
-
----
-
-# 🏆 Achievements
-
-🏅 HackStreet 3.0 Winner
-
-🏅 Hacktoberfest 2025 Super Contributor
-
-🏅 13+ Open Source PRs Merged
-
-🏅 Top 5% Global on LeetCode
-
-🏅 600+ DSA Problems Solved
+- 🏅 **LeetCode Knight** — **1958 peak rating** (Top 3% globally, **600+ problems solved**) · https://leetcode.com/u/techieadi4703
+- 🏅 **Hacktoberfest 2025 Super Contributor** — **13+ Open Source PRs merged**
+- 🏅 **HackStreet 3.0 Winner**
+- 🏅 **Codeforces** — Regular Contest Participant · https://codeforces.com/profile/techieadi4703
 
 ---
 
@@ -325,33 +160,13 @@ https://codeforces.com/profile/techieadi4703
 
 # 📫 Connect With Me
 
-Portfolio
-
-https://adityasrivastava-potfolio.vercel.app
-
-Email
-
-techie.adi47@gmail.com
-
-LinkedIn
-
-https://linkedin.com/in/techieadi4703
-
-GitHub
-
-https://github.com/techieadi4703
-
-Resume
-
-https://drive.google.com/file/d/18skqj-RtomULmWlrchoSWJt2qkRl4MCq/view?usp=sharing
-
-LeetCode
-
-https://leetcode.com/u/techieadi4703
-
-Codeforces
-
-https://codeforces.com/profile/techieadi4703
+- 🎯 **Open to:** Remote SDE / Backend / AI Engineer roles
+- 📧 **Email:** techie.adi47@gmail.com
+- 💼 **LinkedIn:** https://www.linkedin.com/in/techieadi4703
+- 🌐 **Portfolio:** https://adityasrivastava-potfolio.vercel.app
+- 🐙 **GitHub:** https://github.com/techieadi4703
+- 📄 **Resume:** https://drive.google.com/file/d/18skqj-RtomULmWlrchoSWJt2qkRl4MCq/view?usp=sharing
+- 💻 **LeetCode:** https://leetcode.com/u/techieadi4703
 
 ---
 
